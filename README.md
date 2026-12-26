@@ -14,7 +14,7 @@ Este repositório é a galeria do Soto: vídeos prontos, os pedidos e um exemplo
 
 ## Resultados
 
-Clique em um vídeo para abrir o arquivo com som.
+Clique em um vídeo para assistir. Os arquivos também estão na pasta [`videos`](videos).
 
 ### Papel em Pé
 
@@ -22,12 +22,12 @@ Uma maquete de papel que levanta da página. A cena é feita em código, no seu 
 
 | Vulcão no mar | Base em Marte | Navio na tempestade |
 |:---:|:---:|:---:|
-| [![Vídeo em papel de um vulcão nascendo no mar à noite, com lava descendo até as ondas](previas/vulcao.webp)](videos/vulcao.mp4) | [![Vídeo em papel de uma base em Marte durante uma tempestade de areia](previas/marte.webp)](videos/marte.mp4) | [![Vídeo em papel de um veleiro na tempestade, com farol e lua](previas/tempestade.webp)](videos/tempestade.mp4) |
+| [![Vídeo em papel de um vulcão nascendo no mar à noite, com lava descendo até as ondas](previas/vulcao.webp)](https://skills.dagostimsoftware.com.br/midia/video/vulcao.mp4) | [![Vídeo em papel de uma base em Marte durante uma tempestade de areia](previas/marte.webp)](https://skills.dagostimsoftware.com.br/midia/video/marte.mp4) | [![Vídeo em papel de um veleiro na tempestade, com farol e lua](previas/tempestade.webp)](https://skills.dagostimsoftware.com.br/midia/video/tempestade.mp4) |
 | *faz em papel: um vulcão nascendo no meio do mar* | *faz em papel: uma base em Marte na tempestade de areia* | *faz em papel: um navio atravessando a tempestade* |
 
 | Corrida noturna | Cidade de praia | O caramelo que virou fóssil |
 |:---:|:---:|:---:|
-| [![Vídeo em papel de uma corrida noturna por uma rua sinuosa até a chegada](previas/corrida.webp)](videos/corrida.mp4) | [![Vídeo em papel de uma cidade de praia em que o Sol some e a neve cai](previas/cidade-de-praia.webp)](videos/cidade-de-praia.mp4) | [![Vídeo em papel, narrado e legendado, de um cachorro caramelo que vira fóssil](previas/caramelo.webp)](videos/caramelo.mp4) |
+| [![Vídeo em papel de uma corrida noturna por uma rua sinuosa até a chegada](previas/corrida.webp)](https://skills.dagostimsoftware.com.br/midia/video/corrida.mp4) | [![Vídeo em papel de uma cidade de praia em que o Sol some e a neve cai](previas/cidade-de-praia.webp)](https://skills.dagostimsoftware.com.br/midia/video/papel.mp4) | [![Vídeo em papel, narrado e legendado, de um cachorro caramelo que vira fóssil](previas/caramelo.webp)](https://skills.dagostimsoftware.com.br/midia/video/caramelo-narrado.mp4) |
 | *faz em papel: uma corrida noturna pela cidade* | *faz em papel: uma cidade de praia quando o Sol some* | Com roteiro, narração e legenda |
 
 ### Maquete 3D
@@ -36,7 +36,7 @@ Um mundo em miniatura, com luz macia e modelos prontos.
 
 | Quanto pesa uma nuvem? |
 |:---:|
-| [![Vídeo 3D de uma balança com uma nuvem de um lado e elefantes do outro](previas/nuvem.webp)](videos/nuvem.mp4) |
+| [![Vídeo 3D de uma balança com uma nuvem de um lado e elefantes do outro](previas/nuvem.webp)](https://www.youtube.com/shorts/9vjZ7xh1pqU) |
 | Com narração, legenda e a fonte do dado na tela |
 
 ## Um vídeo aberto por dentro
@@ -45,7 +45,7 @@ O vídeo do Caramelo passou pelas etapas do pack, e você pode conferir cada uma
 
 1. **[Tabela de fatos](exemplo-caramelo/tabela-de-fatos.md):** cada afirmação do roteiro, com o link e o trecho da fonte.
 2. **[Narração](exemplo-caramelo/narracao.txt):** o texto escrito em cima da tabela.
-3. **[Vídeo pronto](videos/caramelo.mp4):** 31 segundos, com voz e legenda.
+3. **[Vídeo pronto](https://skills.dagostimsoftware.com.br/midia/video/caramelo-narrado.mp4):** 31 segundos, com voz e legenda.
 4. **[Conferência](exemplo-caramelo/conferencia.md):** 945 quadros lidos, volume medido, nenhuma tela preta e nenhuma imagem congelada.
 
 [![Folha com quadros do vídeo do Caramelo, do começo ao fim](exemplo-caramelo/folha-de-quadros.jpg)](exemplo-caramelo/conferencia.md)
@@ -99,5 +99,7 @@ Soto is a paid pack of Claude Code video skills in Brazilian Portuguese. It turn
 O Papel em Pé é o [Papercraft](https://github.com/xikhar/papercraft), de Shikhar (MIT). A Colagem foi adaptada do [projeto de Anil-matcha](https://github.com/Anil-matcha/vox-ai-motion-graphics-generator) (MIT). Os modelos da Maquete 3D são da [Kenney](https://kenney.nl) (CC0), e a renderização usa [three.js](https://threejs.org) (MIT).
 
 Os vídeos, imagens e textos desta galeria são da Dagostim Software. Pode compartilhar o link; para republicar os arquivos, [fale com a gente](https://www.dagostimsoftware.com.br/).
+
+Mais vídeos no [canal do Soto no YouTube](https://www.youtube.com/@sotoskills).
 
 Feito pela [Dagostim Software](https://www.dagostimsoftware.com.br/). Produto independente, sem vínculo com a Anthropic. Claude e Claude Code são marcas da Anthropic.
